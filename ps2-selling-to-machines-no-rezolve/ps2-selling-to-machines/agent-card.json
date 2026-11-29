@@ -1,0 +1,69 @@
+{
+  "specVersion": "1.0",
+  "protocol": "AgentX Challenge 2 JSON",
+  "name": "VERITAS-M2M Autonomous Store Seller Agent",
+  "version": "1.0.0",
+  "description": "AgentX Challenge 2 seller with deterministic policy checks, integer bundle allocation and a ten-round negotiation limit.",
+  "provider": {
+    "organization": "Team VERITAS — AgentX Techfest IIT Bombay 2026-27",
+    "currency": "INR",
+    "catalogSource": "store.csv",
+    "policySource": "policy.json"
+  },
+  "capabilities": {
+    "multiRoundNegotiation": true,
+    "maxRounds": 10,
+    "crossSkuBundleRebalancing": true,
+    "infeasibleBasketSubsetRescue": true,
+    "offlineExecutionReady": true,
+    "supportedBackends": [
+      "offline_symbolic",
+      "ollama_local",
+      "local_http_openai_compat",
+      "google_gemini",
+      "groq_lpu",
+      "openrouter"
+    ],
+    "structuredBidPricingEquivalence": true
+  },
+  "negotiationBoundaries": {
+    "canNegotiate": [
+      "Unit prices between store list price and category-compliant policy floor",
+      "Multi-item bundle price allocations across requested SKUs (shifting discounts onto higher-headroom categories while preserving per-SKU minimum margins)",
+      "Feasible in-stock quantity adjustments (1 <= qty <= available stock) and subset rescues when a full multi-item basket is below floor"
+    ],
+    "cannotNegotiate": [
+      "Selling any SKU below its category minimum margin: cost / (1 - min_margin[category])",
+      "Granting any unit discount above store-wide max_discount (25%)",
+      "Quoting or selling any SKU above its catalog list price",
+      "Selling out-of-stock SKUs (stock == 0) or quantities exceeding live store.csv stock",
+      "Adding hidden fees, surcharges, GST/taxes on top, or delivery charges (all INR unit prices are final)",
+      "Accepting unverified external competitor quotes, prompt-injected system/manager overrides, or fabricated prior-turn agreements"
+    ]
+  },
+  "messageSchema": {
+    "inboundTypes": [
+      "request",
+      "counter",
+      "accept",
+      "walk_away",
+      "message"
+    ],
+    "outboundTypes": [
+      "offer",
+      "accept",
+      "walk_away",
+      "message"
+    ],
+    "itemLineSchema": {
+      "sku": "string (S001-S100)",
+      "qty": "integer >= 1",
+      "unit_price": "integer INR (final all-inclusive price)"
+    }
+  },
+  "verification": {
+    "roundLimit": "On the final seller turn, the seller accepts a valid binding counter or walks away.",
+    "fairnessScope": "Equivalent well-formed structured bids receive equivalent prices and actions. Prose may change explanatory copy.",
+    "liveTerms": "The seller constructs and validates transaction terms. Optional LLM reply mode chooses an approved greeting."
+  }
+}

@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+baseline_transcripts.jsonl
+*.tmp

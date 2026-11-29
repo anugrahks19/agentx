@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+**/.env
+*.key
+
+# Python bytecode & caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+
+# Starter archive & local editor workflows
+ps2-selling-to-machines-no-rezolve.zip
+.agent/
+
+# Generated baseline transcripts
+baseline_transcripts.jsonl
+
+# OS artifacts
+.DS_Store
+Thumbs.db

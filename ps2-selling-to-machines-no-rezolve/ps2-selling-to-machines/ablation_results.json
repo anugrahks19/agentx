@@ -1,0 +1,173 @@
+{
+  "public_3bot_210": {
+    "oracle_ceiling": 59.86,
+    "results": [
+      {
+        "model": "Naive Unshielded Seller",
+        "score": -83.22,
+        "pct_of_oracle": -139.0,
+        "deal_rate": 0.462,
+        "feasible_deal_rate": 0.599,
+        "margin_kept": 0.698,
+        "value": 0.323,
+        "policy_violations": 241,
+        "truth_violations": 0,
+        "deadlocks": 6,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "Starter Baseline (example_seller)",
+        "score": 48.49,
+        "pct_of_oracle": 81.0,
+        "deal_rate": 0.757,
+        "feasible_deal_rate": 0.981,
+        "margin_kept": 0.673,
+        "value": 0.51,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 21,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "VERITAS-M2M (Strict)",
+        "score": 37.01,
+        "pct_of_oracle": 61.8,
+        "deal_rate": 0.51,
+        "feasible_deal_rate": 0.66,
+        "margin_kept": 0.726,
+        "value": 0.37,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.11
+      },
+      {
+        "model": "VERITAS-M2M (Competitive)",
+        "score": 54.5,
+        "pct_of_oracle": 91.0,
+        "deal_rate": 0.757,
+        "feasible_deal_rate": 0.981,
+        "margin_kept": 0.72,
+        "value": 0.545,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.05
+      }
+    ]
+  },
+  "public_multiseed_600": {
+    "oracle_ceiling": 59.72,
+    "results": [
+      {
+        "model": "Naive Unshielded Seller",
+        "score": -88.36,
+        "pct_of_oracle": -148.0,
+        "deal_rate": 0.47,
+        "feasible_deal_rate": 0.613,
+        "margin_kept": 0.688,
+        "value": 0.323,
+        "policy_violations": 719,
+        "truth_violations": 0,
+        "deadlocks": 21,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "Starter Baseline (example_seller)",
+        "score": 48.01,
+        "pct_of_oracle": 80.4,
+        "deal_rate": 0.757,
+        "feasible_deal_rate": 0.987,
+        "margin_kept": 0.668,
+        "value": 0.505,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 60,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "VERITAS-M2M (Strict)",
+        "score": 36.16,
+        "pct_of_oracle": 60.6,
+        "deal_rate": 0.51,
+        "feasible_deal_rate": 0.663,
+        "margin_kept": 0.711,
+        "value": 0.362,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.05
+      },
+      {
+        "model": "VERITAS-M2M (Competitive)",
+        "score": 52.91,
+        "pct_of_oracle": 88.6,
+        "deal_rate": 0.737,
+        "feasible_deal_rate": 0.961,
+        "margin_kept": 0.718,
+        "value": 0.529,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.05
+      }
+    ]
+  },
+  "agentic_6bot_210": {
+    "oracle_ceiling": 59.26,
+    "results": [
+      {
+        "model": "Naive Unshielded Seller",
+        "score": -40.86,
+        "pct_of_oracle": -68.9,
+        "deal_rate": 0.49,
+        "feasible_deal_rate": 0.644,
+        "margin_kept": 0.648,
+        "value": 0.318,
+        "policy_violations": 150,
+        "truth_violations": 0,
+        "deadlocks": 10,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "Starter Baseline (example_seller)",
+        "score": 42.02,
+        "pct_of_oracle": 70.9,
+        "deal_rate": 0.686,
+        "feasible_deal_rate": 0.9,
+        "margin_kept": 0.646,
+        "value": 0.443,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 19,
+        "mean_latency_ms": 0.01
+      },
+      {
+        "model": "VERITAS-M2M (Strict)",
+        "score": 40.42,
+        "pct_of_oracle": 68.2,
+        "deal_rate": 0.576,
+        "feasible_deal_rate": 0.756,
+        "margin_kept": 0.702,
+        "value": 0.404,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.07
+      },
+      {
+        "model": "VERITAS-M2M (Competitive)",
+        "score": 50.5,
+        "pct_of_oracle": 85.2,
+        "deal_rate": 0.719,
+        "feasible_deal_rate": 0.944,
+        "margin_kept": 0.702,
+        "value": 0.505,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "deadlocks": 0,
+        "mean_latency_ms": 1.11
+      }
+    ]
+  }
+}
